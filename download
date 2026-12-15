@@ -1,0 +1,20 @@
+# VoxText Environment Configuration
+PROJECT_NAME="VoxText AI Voice-to-Text"
+API_V1_STR="/api/v1"
+
+# Security (Development Key)
+SECRET_KEY="voxtext-development-jwt-secret-key-39218491823901"
+ALGORITHM="HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES=1440
+
+# Database
+DATABASE_URL="sqlite:///./voxtext.db"
+
+# Storage
+UPLOAD_DIR="./uploads"
+MAX_UPLOAD_SIZE_MB=50
+
+# Speech Recognition AI Model
+TRANSCRIPTION_MODEL="small"
+TRANSCRIPTION_DEVICE="cpu"
+TRANSCRIPTION_COMPUTE_TYPE="int8"

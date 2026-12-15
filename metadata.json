@@ -1,0 +1,78 @@
+{
+  "model_class": "SERModel",
+  "num_classes": 8,
+  "label_to_index": {
+    "neutral": 0,
+    "calm": 1,
+    "happy": 2,
+    "sad": 3,
+    "angry": 4,
+    "fearful": 5,
+    "disgust": 6,
+    "surprised": 7
+  },
+  "ordered_labels": [
+    "neutral",
+    "calm",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "surprised"
+  ],
+  "preprocessing": {
+    "sample_rate": 16000,
+    "n_fft": 1024,
+    "hop_length": 256,
+    "n_mels": 128,
+    "target_frames": 128,
+    "fmin": 0.0,
+    "fmax": 8000.0,
+    "top_db": 80.0
+  },
+  "training": {
+    "dataset_root": "C:\\Users\\gotlu\\Downloads\\Audio_Speech_Actors_01-24_16k\\Audio_Speech_Actors_01-24_16k",
+    "train_actors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "val_actors": [
+      21,
+      22
+    ],
+    "test_actors": [
+      23,
+      24
+    ],
+    "epochs_run": 35,
+    "best_val_loss": 1.920614,
+    "best_val_acc": 0.333333,
+    "test_loss": 1.987413,
+    "test_acc": 0.25,
+    "macro_f1": 0.197931,
+    "batch_size": 32,
+    "lr": 0.001,
+    "patience": 10,
+    "seed": 42
+  },
+  "checkpoint": "C:\\Users\\gotlu\\Downloads\\Voxtext\\Voxtext\\backend\\ser\\checkpoints\\best_model.pt"
+}
